@@ -1,4 +1,4 @@
 # New Project
 
-This project was created from local system. created by moin
+This project was created from local system. created by Moin.
  
